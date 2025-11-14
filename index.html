@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard de Criptomoedas</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Dashboard de Criptomoedas</h1>
+        <div class="filters">
+          <label for="period">Variação:</label>
+          <select id="period">
+            <option value="7" selected>Últimos 7 dias</option>
+            <option value="30">Últimos 30 dias</option>
+            <option value="60">Últimos 60 dias</option>
+          </select>
+        </div>
+      </header>
+
+      <div class="desc">
+        <p>
+          Projeto em desenvolvimento, atualmente os dados não atualizam ao
+          recarregar a página, coloquei um cache no localStorage, e só atualiza,
+          caso recarregue a página 1 minuto depois. No filtro de Variação,
+          altera a porcentagem de variação ao clicar, e salva no local novamente
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card Bitcoin -->
+        <div class="card crypto-card">
+          <div class="card-header">
+            <h2>₿ Bitcoin</h2>
+            <span class="card-icon">💎</span>
+          </div>
+          <div class="card-content">
+            <div class="metric-value" id="crypto-price">-</div>
+            <div class="metric-label">Bitcoin (USD)</div>
+            <div class="metric-change" id="crypto-change">-</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="charts-grid">
+        <div class="chart-container">
+          <h3>Preço do Bitcoin (7 dias)</h3>
+          <canvas id="cryptoChart"></canvas>
+        </div> -->
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
